@@ -92,12 +92,48 @@ B.Tech, Information Technology · CGPA 7.88/10 · 2021 – 2025
 
 ---
 
-## 📊 GitHub Stats
+## 🎮 Game Zone
+
+### 🐍 Snake eating my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishna-9394/krishna-9394/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishna-9394/krishna-9394/output/github-contribution-grid-snake.svg">
+  <img alt="Snake animation eating my contribution graph" src="https://raw.githubusercontent.com/krishna-9394/krishna-9394/output/github-contribution-grid-snake.svg">
+</picture>
+
+### 🏆 Trophy Cabinet
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=krishna-9394&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna-9394&layout=compact&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-trophy.vercel.app/?username=krishna-9394&theme=flat&no-frame=true&row=1&column=7&margin-w=10" alt="GitHub trophies" />
 </p>
+
+### 🔥 Streak
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=krishna-9394&hide_border=true" alt="Commit streak" />
+</p>
+
+### 📊 Player Stats
+
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most committed languages" />
+</p>
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Repos per language" />
+  <img height="170" src="./profile-summary-card-output/default/4-productive-time.svg" alt="Productive time" />
+</p>
+
+### ⚔️ Quest Log: Latest Commits
+
+<!--START_SECTION:commits-->
+| | Commit ID | Repo | Quest | When |
+|---|---|---|---|---|
+| ⏳ | _Loading..._ | | Run the **Update recent commits** workflow once to fill this in | |
+<!--END_SECTION:commits-->
+
+<sub>Public commits only. Updated automatically by GitHub Actions.</sub>
 
 ---
 
