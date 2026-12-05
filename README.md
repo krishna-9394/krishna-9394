@@ -131,12 +131,12 @@ B.Tech, Information Technology · CGPA 7.88/10 · 2021 – 2025
 | | Commit ID | Repo | Quest | When |
 |---|---|---|---|---|
 | 🗡️ | [`a0abe75`](https://github.com/krishna-9394/Threads_Prototype/commit/a0abe7530fa7eae334f5c67f0f77f9d5838d33c3) | [krishna-9394/Threads_Prototype](https://github.com/krishna-9394/Threads_Prototype) | Study resources dump | 3d ago |
-| ⚔️ | [`6058239`](https://github.com/krishna-9394/krishna-9394/commit/6058239b085a027de22eb26453b02630654e6175) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add script to update README with latest commits | 3d ago |
-| ⚔️ | [`f3367cb`](https://github.com/krishna-9394/krishna-9394/commit/f3367cbd82d759b528bea21c1a115d7acd9b6e68) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add workflow to update recent commits every 6 hours | 3d ago |
-| ⚔️ | [`196e805`](https://github.com/krishna-9394/krishna-9394/commit/196e805f3e4673b6f23965a5c4cbc44d473b6d32) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add GitHub Actions workflow for profile cards generation | 3d ago |
-| ⚔️ | [`667011c`](https://github.com/krishna-9394/krishna-9394/commit/667011c9f0a00032d4dc1e73840fd38019d65457) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add GitHub Actions workflow for Snake generation | 3d ago |
-| 🗡️ | [`63d85a5`](https://github.com/krishna-9394/krishna-9394/commit/63d85a56a5866a30b40dea188d2ec6f736d59a5d) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Introduce Game Zone with stats and trophies | 3d ago |
-| 🗡️ | [`c5a4e5d`](https://github.com/krishna-9394/krishna-9394/commit/c5a4e5d112bd3f4630f51b2a999d69e4897e941f) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Revise README with personal and professional details | 3d ago |
+| ⚔️ | [`6058239`](https://github.com/krishna-9394/krishna-9394/commit/6058239b085a027de22eb26453b02630654e6175) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add script to update README with latest commits | 4d ago |
+| ⚔️ | [`f3367cb`](https://github.com/krishna-9394/krishna-9394/commit/f3367cbd82d759b528bea21c1a115d7acd9b6e68) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add workflow to update recent commits every 6 hours | 4d ago |
+| ⚔️ | [`196e805`](https://github.com/krishna-9394/krishna-9394/commit/196e805f3e4673b6f23965a5c4cbc44d473b6d32) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add GitHub Actions workflow for profile cards generation | 4d ago |
+| ⚔️ | [`667011c`](https://github.com/krishna-9394/krishna-9394/commit/667011c9f0a00032d4dc1e73840fd38019d65457) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Add GitHub Actions workflow for Snake generation | 4d ago |
+| 🗡️ | [`63d85a5`](https://github.com/krishna-9394/krishna-9394/commit/63d85a56a5866a30b40dea188d2ec6f736d59a5d) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Introduce Game Zone with stats and trophies | 4d ago |
+| 🗡️ | [`c5a4e5d`](https://github.com/krishna-9394/krishna-9394/commit/c5a4e5d112bd3f4630f51b2a999d69e4897e941f) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Revise README with personal and professional details | 4d ago |
 | 🗡️ | [`9c4d4e7`](https://github.com/krishna-9394/krishna-9394/commit/9c4d4e7b4c4195edffa8314ac74b828a7b09e47a) | [krishna-9394/krishna-9394](https://github.com/krishna-9394/krishna-9394) | Initial commit | 4d ago |
 <!--END_SECTION:commits-->
 
